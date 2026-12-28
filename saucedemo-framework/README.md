@@ -1,8 +1,13 @@
 # SauceDemo Playwright Framework (JavaScript, Page Object Model)
 
 ## Setup
+From this directory:
+
     npm install
     npx playwright install
+
+From the repository root, install with `npm ci --prefix saucedemo-framework`.
+The root `npm test` and `npm run test:<suite>` commands forward to this project.
 
 ## Run
 | Command | Runs |

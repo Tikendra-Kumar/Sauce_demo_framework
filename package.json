@@ -1,4 +1,14 @@
 {
+  "scripts": {
+    "test": "npm --prefix saucedemo-framework test",
+    "test:smoke": "npm --prefix saucedemo-framework run test:smoke",
+    "test:sanity": "npm --prefix saucedemo-framework run test:sanity",
+    "test:regression": "npm --prefix saucedemo-framework run test:regression",
+    "test:functional": "npm --prefix saucedemo-framework run test:functional",
+    "test:a11y": "npm --prefix saucedemo-framework run test:a11y",
+    "test:headed": "npm --prefix saucedemo-framework run test:headed",
+    "report": "npm --prefix saucedemo-framework run report"
+  },
   "dependencies": {
     "dotenv": "^18.0.10"
   }

@@ -1,8 +1,8 @@
 const { test, expect, data } = require('../../fixtures/test');
 
 test.describe('Inventory', { tag: '@regression' }, () => {
-  test.beforeEach(async ({ loggedIn, inventoryPage }) => {
-    await expect(loggedIn).toHaveURL(/inventory/);
+  test.beforeEach(async ({ page, loggedIn, inventoryPage }) => {
+    await expect(page).toHaveURL(/inventory/);
     await expect(inventoryPage.title).toHaveText('Products');
   });
 

@@ -7,7 +7,9 @@ class CartPage {
   }
 
   item(name) {
-    return this.items.filter({ hasText: name });
+    return this.items.filter({
+      has: this.page.locator('[data-test="inventory-item-name"]', { hasText: name }),
+    });
   }
 
   async remove(name) {

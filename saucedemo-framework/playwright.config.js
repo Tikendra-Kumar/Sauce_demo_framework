@@ -9,13 +9,10 @@ module.exports = defineConfig({
   reporter: 'html',
   use: {
     baseURL: 'https://www.saucedemo.com',
-     
     screenshot: 'on',
     video: 'on',
     trace: 'on',
-      use: {
     testIdAttribute: 'data-test',
-  },
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },

@@ -18,9 +18,9 @@ test.describe('Accessibility', { tag: '@a11y' }, () => {
     expect(violations).toEqual([]);
   });
 
-  test('inventory page', async ({ loggedIn }) => {
-    // Use the `loggedIn` page returned by your fixture (or `page`)
-    const violations = await seriousViolations(loggedIn);
+  test('inventory page', async ({ page, loggedIn }) => {
+    await expect(page).toHaveURL(/inventory/);
+    const violations = await seriousViolations(page);
     expect(violations).toEqual([]);
   });
 });

@@ -11,7 +11,9 @@ class InventoryPage {
   }
 
   item(name) {
-    return this.items.filter({ hasText: name });
+    return this.items.filter({
+      has: this.page.locator('[data-test="inventory-item-name"]', { hasText: name }),
+    });
   }
 
   async addToCart(name) {
@@ -33,7 +35,9 @@ class InventoryPage {
 
   async logout() {
     await this.page.getByRole('button', { name: 'Open Menu' }).click();
-    await this.page.locator('[data-test="logout-sidebar-link"]').click();
+    const logoutLink = this.page.locator('[data-test="logout-sidebar-link"]');
+    await logoutLink.waitFor({ state: 'visible' });
+    await logoutLink.click();
   }
 }
 
